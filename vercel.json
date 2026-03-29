@@ -1,6 +1,4 @@
 {
-  "cleanUrls": true,
-  "trailingSlash": false,
   "headers": [
     {
       "source": "/(.*)",
@@ -8,12 +6,6 @@
         { "key": "X-Content-Type-Options", "value": "nosniff" },
         { "key": "X-Frame-Options", "value": "DENY" },
         { "key": "X-XSS-Protection", "value": "1; mode=block" }
-      ]
-    },
-    {
-      "source": "/Ravi_Resume_Updated.pdf",
-      "headers": [
-        { "key": "Content-Disposition", "value": "attachment; filename=Ravi_Teja_Pusarla_Resume.pdf" }
       ]
     }
   ]
